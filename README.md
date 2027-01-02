@@ -21,6 +21,7 @@ This is not an official publication, and Parliament has no part in it.
 Source: Lok Sabha Secretariat, Parliament of India (sansad.in). Reproduced word for word; copyright
 remains with the Lok Sabha Secretariat.
 Ministers and their offices: Lok Sabha Secretariat, Council of Ministers 1947-2015; Trivedi Centre for Political Data, Ashoka University (1990-2021); Wikipedia (CC BY-SA 4.0); Cabinet Secretariat.
+Members' portraits (`people/photos/`) are small copies of those on sansad.in, Parliament of India.
 
 If you reuse the text, give the same credit: the source, the session and the date.
 
